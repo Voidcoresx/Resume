@@ -618,7 +618,7 @@ footer{padding:30px 0 40px;color:var(--muted);font-size:15px}
       if(ar){const k=norm(n.nodeValue);if(k&&Object.prototype.hasOwnProperty.call(AR,k)){if(!orig.has(n))orig.set(n,n.nodeValue);const m=n.nodeValue.match(/^(\s*)[\s\S]*?(\s*)$/);n.nodeValue=m[1]+AR[k]+m[2];}}
       else if(orig.has(n)){n.nodeValue=orig.get(n);orig.delete(n);}
     }
-    document.title=ar?'باسل جواش — مهندس شاشات LED':tEN;
+    document.title=ar?'باسل تيسير جواش — مهندس شاشات LED':tEN;
     const b=document.getElementById('langBtn');b.textContent=ar?'English':'عربي';b.lang=ar?'en':'ar';b.setAttribute('aria-label',ar?'Switch to English':'التبديل إلى العربية');
     document.dispatchEvent(new Event('langchange'));
     try{localStorage.setItem('bj-lang',root.lang)}catch(e){}
